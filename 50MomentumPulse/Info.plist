@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<false/>
+		<key>UISceneConfigurations</key>
+		<dict>
+			<key>UIWindowSceneSessionRoleApplication</key>
+			<array>
+				<dict>
+					<key>UISceneConfigurationName</key>
+					<string>Default Configuration</string>
+					<key>UISceneDelegateClassName</key>
+					<string>$(PRODUCT_MODULE_NAME).SceneDelegate</string>
+					<key>UISceneStoryboardFile</key>
+					<string>Main</string>
+				</dict>
+			</array>
+		</dict>
+	</dict>
+	<key>NSHealthShareUsageDescription</key>
+	<string>Momentum Pulse needs access to your health data to analyze your sleep, HRV, and activity levels for optimal workout timing.</string>
+	<key>NSHealthUpdateUsageDescription</key>
+	<string>Momentum Pulse needs access to update your health data to track your recovery metrics.</string>
+	<key>NSCalendarsUsageDescription</key>
+	<string>Momentum Pulse needs access to your calendar to find optimal workout time slots and avoid scheduling conflicts.</string>
+</dict>
+</plist>

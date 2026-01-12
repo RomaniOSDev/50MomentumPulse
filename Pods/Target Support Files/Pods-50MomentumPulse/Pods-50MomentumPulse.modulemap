@@ -1,0 +1,6 @@
+framework module Pods_50MomentumPulse {
+  umbrella header "Pods-50MomentumPulse-umbrella.h"
+
+  export *
+  module * { export * }
+}
