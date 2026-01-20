@@ -97,13 +97,13 @@ class SettingsViewModel: ObservableObject {
     }
     
     func openPrivacyPolicy() {
-        if let url = URL(string: "https://example.com/privacy-policy") {
+        if let url = URL(string: "https://www.termsfeed.com/live/a0365cd3-01e3-4fdf-80af-f5a8bb0c4f49") {
             UIApplication.shared.open(url)
         }
     }
     
     func openTermsOfService() {
-        if let url = URL(string: "https://example.com/terms-of-service") {
+        if let url = URL(string: "https://www.termsfeed.com/live/973843c0-3ebd-4465-afd0-77e58099a54e") {
             UIApplication.shared.open(url)
         }
     }

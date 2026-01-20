@@ -21,11 +21,5 @@
 			</array>
 		</dict>
 	</dict>
-	<key>NSHealthShareUsageDescription</key>
-	<string>Momentum Pulse needs access to your health data to analyze your sleep, HRV, and activity levels for optimal workout timing.</string>
-	<key>NSHealthUpdateUsageDescription</key>
-	<string>Momentum Pulse needs access to update your health data to track your recovery metrics.</string>
-	<key>NSCalendarsUsageDescription</key>
-	<string>Momentum Pulse needs access to your calendar to find optimal workout time slots and avoid scheduling conflicts.</string>
 </dict>
 </plist>

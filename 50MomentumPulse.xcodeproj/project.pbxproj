@@ -3,29 +3,75 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 70;
+	objectVersion = 60;
 	objects = {
+
+/* Begin PBXBuildFile section */
+		746B52852F1F8DC90018E61A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 746B527B2F1F8DC90018E61A /* Assets.xcassets */; };
+		746B52872F1F8DC90018E61A /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 746B527F2F1F8DC90018E61A /* LaunchScreen.storyboard */; };
+		746B52882F1F8DC90018E61A /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 746B52812F1F8DC90018E61A /* Main.storyboard */; };
+		746B52892F1F8DC90018E61A /* Color+MP.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746B525F2F1F8DC90018E61A /* Color+MP.swift */; };
+		746B528A2F1F8DC90018E61A /* WidgetData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746B52612F1F8DC90018E61A /* WidgetData.swift */; };
+		746B528B2F1F8DC90018E61A /* WorkoutHistory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746B52622F1F8DC90018E61A /* WorkoutHistory.swift */; };
+		746B528C2F1F8DC90018E61A /* DashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746B52642F1F8DC90018E61A /* DashboardViewModel.swift */; };
+		746B528D2F1F8DC90018E61A /* HistoryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746B52652F1F8DC90018E61A /* HistoryViewModel.swift */; };
+		746B528E2F1F8DC90018E61A /* PlannerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746B52662F1F8DC90018E61A /* PlannerViewModel.swift */; };
+		746B528F2F1F8DC90018E61A /* RecoveryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746B52672F1F8DC90018E61A /* RecoveryViewModel.swift */; };
+		746B52902F1F8DC90018E61A /* SettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746B52682F1F8DC90018E61A /* SettingsViewModel.swift */; };
+		746B52912F1F8DC90018E61A /* CheckLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746B526A2F1F8DC90018E61A /* CheckLink.swift */; };
+		746B52922F1F8DC90018E61A /* InternetViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746B526B2F1F8DC90018E61A /* InternetViewController.swift */; };
+		746B52932F1F8DC90018E61A /* LoaderViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746B526C2F1F8DC90018E61A /* LoaderViewController.swift */; };
+		746B52942F1F8DC90018E61A /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746B526E2F1F8DC90018E61A /* DashboardView.swift */; };
+		746B52952F1F8DC90018E61A /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746B526F2F1F8DC90018E61A /* HistoryView.swift */; };
+		746B52962F1F8DC90018E61A /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746B52702F1F8DC90018E61A /* OnboardingView.swift */; };
+		746B52972F1F8DC90018E61A /* PlannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746B52712F1F8DC90018E61A /* PlannerView.swift */; };
+		746B52982F1F8DC90018E61A /* RecoveryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746B52722F1F8DC90018E61A /* RecoveryView.swift */; };
+		746B52992F1F8DC90018E61A /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746B52732F1F8DC90018E61A /* SettingsView.swift */; };
+		746B529A2F1F8DC90018E61A /* EnergyCompassWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746B52752F1F8DC90018E61A /* EnergyCompassWidget.swift */; };
+		746B529B2F1F8DC90018E61A /* MomentumPulseWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746B52762F1F8DC90018E61A /* MomentumPulseWidgets.swift */; };
+		746B529C2F1F8DC90018E61A /* NextBestWindowWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746B52772F1F8DC90018E61A /* NextBestWindowWidget.swift */; };
+		746B529D2F1F8DC90018E61A /* RecoveryScoreWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746B52782F1F8DC90018E61A /* RecoveryScoreWidget.swift */; };
+		746B529E2F1F8DC90018E61A /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746B527A2F1F8DC90018E61A /* AppDelegate.swift */; };
+		746B529F2F1F8DC90018E61A /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746B527C2F1F8DC90018E61A /* ContentView.swift */; };
+		746B52A02F1F8DC90018E61A /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746B52822F1F8DC90018E61A /* SceneDelegate.swift */; };
+		746B52A12F1F8DC90018E61A /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746B52832F1F8DC90018E61A /* ViewController.swift */; };
+/* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		32347E9280D9CD773F69270C /* Pods_50MomentumPulse.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_50MomentumPulse.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		434D6B717F7516048007E981 /* Pods-50MomentumPulse.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-50MomentumPulse.debug.xcconfig"; path = "Target Support Files/Pods-50MomentumPulse/Pods-50MomentumPulse.debug.xcconfig"; sourceTree = "<group>"; };
 		740353322F14D8F3005F5EEF /* 50MomentumPulse.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 50MomentumPulse.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		746B525F2F1F8DC90018E61A /* Color+MP.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+MP.swift"; sourceTree = "<group>"; };
+		746B52612F1F8DC90018E61A /* WidgetData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetData.swift; sourceTree = "<group>"; };
+		746B52622F1F8DC90018E61A /* WorkoutHistory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutHistory.swift; sourceTree = "<group>"; };
+		746B52642F1F8DC90018E61A /* DashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardViewModel.swift; sourceTree = "<group>"; };
+		746B52652F1F8DC90018E61A /* HistoryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryViewModel.swift; sourceTree = "<group>"; };
+		746B52662F1F8DC90018E61A /* PlannerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlannerViewModel.swift; sourceTree = "<group>"; };
+		746B52672F1F8DC90018E61A /* RecoveryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecoveryViewModel.swift; sourceTree = "<group>"; };
+		746B52682F1F8DC90018E61A /* SettingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewModel.swift; sourceTree = "<group>"; };
+		746B526A2F1F8DC90018E61A /* CheckLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckLink.swift; sourceTree = "<group>"; };
+		746B526B2F1F8DC90018E61A /* InternetViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InternetViewController.swift; sourceTree = "<group>"; };
+		746B526C2F1F8DC90018E61A /* LoaderViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoaderViewController.swift; sourceTree = "<group>"; };
+		746B526E2F1F8DC90018E61A /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		746B526F2F1F8DC90018E61A /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		746B52702F1F8DC90018E61A /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		746B52712F1F8DC90018E61A /* PlannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlannerView.swift; sourceTree = "<group>"; };
+		746B52722F1F8DC90018E61A /* RecoveryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecoveryView.swift; sourceTree = "<group>"; };
+		746B52732F1F8DC90018E61A /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		746B52752F1F8DC90018E61A /* EnergyCompassWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EnergyCompassWidget.swift; sourceTree = "<group>"; };
+		746B52762F1F8DC90018E61A /* MomentumPulseWidgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MomentumPulseWidgets.swift; sourceTree = "<group>"; };
+		746B52772F1F8DC90018E61A /* NextBestWindowWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NextBestWindowWidget.swift; sourceTree = "<group>"; };
+		746B52782F1F8DC90018E61A /* RecoveryScoreWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecoveryScoreWidget.swift; sourceTree = "<group>"; };
+		746B527A2F1F8DC90018E61A /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		746B527B2F1F8DC90018E61A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		746B527C2F1F8DC90018E61A /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		746B527D2F1F8DC90018E61A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		746B527E2F1F8DC90018E61A /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		746B52802F1F8DC90018E61A /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		746B52822F1F8DC90018E61A /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		746B52832F1F8DC90018E61A /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		797DEF1FD2C7ECDF100742F1 /* Pods-50MomentumPulse.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-50MomentumPulse.release.xcconfig"; path = "Target Support Files/Pods-50MomentumPulse/Pods-50MomentumPulse.release.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		7403536C2F14D963005F5EEF /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 740353312F14D8F3005F5EEF /* 50MomentumPulse */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		740353642F14D963005F5EEF /* 50MomentumPulse */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (7403536C2F14D963005F5EEF /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (); path = 50MomentumPulse; sourceTree = "<group>"; };
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		7403532F2F14D8F3005F5EEF /* Frameworks */ = {
@@ -50,7 +96,7 @@
 		740353292F14D8F3005F5EEF = {
 			isa = PBXGroup;
 			children = (
-				740353642F14D963005F5EEF /* 50MomentumPulse */,
+				746B52842F1F8DC90018E61A /* 50MomentumPulse */,
 				740353332F14D8F3005F5EEF /* Products */,
 				04228B6771B36D9348DD0F18 /* Pods */,
 				C03BB87E5986AF204F28E6DC /* Frameworks */,
@@ -63,6 +109,90 @@
 				740353322F14D8F3005F5EEF /* 50MomentumPulse.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		746B52602F1F8DC90018E61A /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				746B525F2F1F8DC90018E61A /* Color+MP.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		746B52632F1F8DC90018E61A /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				746B52612F1F8DC90018E61A /* WidgetData.swift */,
+				746B52622F1F8DC90018E61A /* WorkoutHistory.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		746B52692F1F8DC90018E61A /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				746B52642F1F8DC90018E61A /* DashboardViewModel.swift */,
+				746B52652F1F8DC90018E61A /* HistoryViewModel.swift */,
+				746B52662F1F8DC90018E61A /* PlannerViewModel.swift */,
+				746B52672F1F8DC90018E61A /* RecoveryViewModel.swift */,
+				746B52682F1F8DC90018E61A /* SettingsViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		746B526D2F1F8DC90018E61A /* LoadingView */ = {
+			isa = PBXGroup;
+			children = (
+				746B526A2F1F8DC90018E61A /* CheckLink.swift */,
+				746B526B2F1F8DC90018E61A /* InternetViewController.swift */,
+				746B526C2F1F8DC90018E61A /* LoaderViewController.swift */,
+			);
+			path = LoadingView;
+			sourceTree = "<group>";
+		};
+		746B52742F1F8DC90018E61A /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				746B526D2F1F8DC90018E61A /* LoadingView */,
+				746B526E2F1F8DC90018E61A /* DashboardView.swift */,
+				746B526F2F1F8DC90018E61A /* HistoryView.swift */,
+				746B52702F1F8DC90018E61A /* OnboardingView.swift */,
+				746B52712F1F8DC90018E61A /* PlannerView.swift */,
+				746B52722F1F8DC90018E61A /* RecoveryView.swift */,
+				746B52732F1F8DC90018E61A /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		746B52792F1F8DC90018E61A /* Widgets */ = {
+			isa = PBXGroup;
+			children = (
+				746B52752F1F8DC90018E61A /* EnergyCompassWidget.swift */,
+				746B52762F1F8DC90018E61A /* MomentumPulseWidgets.swift */,
+				746B52772F1F8DC90018E61A /* NextBestWindowWidget.swift */,
+				746B52782F1F8DC90018E61A /* RecoveryScoreWidget.swift */,
+			);
+			path = Widgets;
+			sourceTree = "<group>";
+		};
+		746B52842F1F8DC90018E61A /* 50MomentumPulse */ = {
+			isa = PBXGroup;
+			children = (
+				746B52602F1F8DC90018E61A /* Extensions */,
+				746B52632F1F8DC90018E61A /* Models */,
+				746B52692F1F8DC90018E61A /* ViewModels */,
+				746B52742F1F8DC90018E61A /* Views */,
+				746B52792F1F8DC90018E61A /* Widgets */,
+				746B527A2F1F8DC90018E61A /* AppDelegate.swift */,
+				746B527B2F1F8DC90018E61A /* Assets.xcassets */,
+				746B527C2F1F8DC90018E61A /* ContentView.swift */,
+				746B527D2F1F8DC90018E61A /* Info.plist */,
+				746B527F2F1F8DC90018E61A /* LaunchScreen.storyboard */,
+				746B52812F1F8DC90018E61A /* Main.storyboard */,
+				746B52822F1F8DC90018E61A /* SceneDelegate.swift */,
+				746B52832F1F8DC90018E61A /* ViewController.swift */,
+			);
+			path = 50MomentumPulse;
 			sourceTree = "<group>";
 		};
 		C03BB87E5986AF204F28E6DC /* Frameworks */ = {
@@ -88,9 +218,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				740353642F14D963005F5EEF /* 50MomentumPulse */,
 			);
 			name = 50MomentumPulse;
 			productName = 50MomentumPulse;
@@ -135,6 +262,9 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				746B52852F1F8DC90018E61A /* Assets.xcassets in Resources */,
+				746B52872F1F8DC90018E61A /* LaunchScreen.storyboard in Resources */,
+				746B52882F1F8DC90018E61A /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -170,10 +300,54 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				746B52892F1F8DC90018E61A /* Color+MP.swift in Sources */,
+				746B528A2F1F8DC90018E61A /* WidgetData.swift in Sources */,
+				746B528B2F1F8DC90018E61A /* WorkoutHistory.swift in Sources */,
+				746B528C2F1F8DC90018E61A /* DashboardViewModel.swift in Sources */,
+				746B528D2F1F8DC90018E61A /* HistoryViewModel.swift in Sources */,
+				746B528E2F1F8DC90018E61A /* PlannerViewModel.swift in Sources */,
+				746B528F2F1F8DC90018E61A /* RecoveryViewModel.swift in Sources */,
+				746B52902F1F8DC90018E61A /* SettingsViewModel.swift in Sources */,
+				746B52912F1F8DC90018E61A /* CheckLink.swift in Sources */,
+				746B52922F1F8DC90018E61A /* InternetViewController.swift in Sources */,
+				746B52932F1F8DC90018E61A /* LoaderViewController.swift in Sources */,
+				746B52942F1F8DC90018E61A /* DashboardView.swift in Sources */,
+				746B52952F1F8DC90018E61A /* HistoryView.swift in Sources */,
+				746B52962F1F8DC90018E61A /* OnboardingView.swift in Sources */,
+				746B52972F1F8DC90018E61A /* PlannerView.swift in Sources */,
+				746B52982F1F8DC90018E61A /* RecoveryView.swift in Sources */,
+				746B52992F1F8DC90018E61A /* SettingsView.swift in Sources */,
+				746B529A2F1F8DC90018E61A /* EnergyCompassWidget.swift in Sources */,
+				746B529B2F1F8DC90018E61A /* MomentumPulseWidgets.swift in Sources */,
+				746B529C2F1F8DC90018E61A /* NextBestWindowWidget.swift in Sources */,
+				746B529D2F1F8DC90018E61A /* RecoveryScoreWidget.swift in Sources */,
+				746B529E2F1F8DC90018E61A /* AppDelegate.swift in Sources */,
+				746B529F2F1F8DC90018E61A /* ContentView.swift in Sources */,
+				746B52A02F1F8DC90018E61A /* SceneDelegate.swift in Sources */,
+				746B52A12F1F8DC90018E61A /* ViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		746B527F2F1F8DC90018E61A /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				746B527E2F1F8DC90018E61A /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		746B52812F1F8DC90018E61A /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				746B52802F1F8DC90018E61A /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
 		740353462F14D8F4005F5EEF /* Debug */ = {
@@ -186,6 +360,10 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 50MomentumPulse/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Uno×Momentum Pulse";
+				INFOPLIST_KEY_NSCalendarsUsageDescription = "Momentum Pulse needs access to your calendar to find optimal workout time slots and avoid scheduling conflicts.";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Momentum Pulse needs access to your health data to analyze your sleep, HRV, and activity levels for optimal workout timing.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "Momentum Pulse needs access to update your health data to track your recovery metrics.";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -197,7 +375,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "home.-0MomentumPulse";
+				PRODUCT_BUNDLE_IDENTIFIER = com.bar.n9m0m3ntp7ls;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -223,6 +401,10 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 50MomentumPulse/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Uno×Momentum Pulse";
+				INFOPLIST_KEY_NSCalendarsUsageDescription = "Momentum Pulse needs access to your calendar to find optimal workout time slots and avoid scheduling conflicts.";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Momentum Pulse needs access to your health data to analyze your sleep, HRV, and activity levels for optimal workout timing.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "Momentum Pulse needs access to update your health data to track your recovery metrics.";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -234,7 +416,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "home.-0MomentumPulse";
+				PRODUCT_BUNDLE_IDENTIFIER = com.bar.n9m0m3ntp7ls;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
