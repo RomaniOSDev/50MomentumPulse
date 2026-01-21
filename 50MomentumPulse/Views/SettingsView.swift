@@ -14,28 +14,6 @@ struct SettingsView: View {
         NavigationView {
             Form {
                 Section(header: Text("Health Connect")) {
-                    HStack {
-                        Image(systemName: "heart.fill")
-                            .foregroundColor(Color.mpEnergy)
-                        Text("HealthKit")
-                        Spacer()
-                        if viewModel.healthKitAuthorized {
-                            Image(systemName: "checkmark.circle.fill")
-                                .foregroundColor(.green)
-                        } else {
-                            Text("Not Connected")
-                                .foregroundColor(.gray)
-                        }
-                    }
-                    
-                    if !viewModel.healthKitAuthorized {
-                        Button(action: {
-                            viewModel.requestHealthKitAccess()
-                        }) {
-                            Text("Connect HealthKit")
-                                .foregroundColor(Color.mpEnergy)
-                        }
-                    }
                     
                     HStack {
                         Image(systemName: "calendar")
