@@ -7,19 +7,16 @@
 
 import Foundation
 import Combine
-import HealthKit
 import EventKit
 import StoreKit
 import UIKit
 
 class SettingsViewModel: ObservableObject {
-    @Published var healthKitAuthorized: Bool = false
     @Published var calendarAuthorized: Bool = false
     @Published var notificationsEnabled: Bool = true
     @Published var weeklyGoal: Int = 3
     @Published var preferredWorkoutTime: String = "Evening"
     
-    private let healthStore = HKHealthStore()
     private let eventStore = EKEventStore()
     private var cancellables = Set<AnyCancellable>()
     
@@ -28,37 +25,9 @@ class SettingsViewModel: ObservableObject {
     }
     
     func checkAuthorizations() {
-        // Check HealthKit authorization
-        if HKHealthStore.isHealthDataAvailable() {
-            let sleepType = HKObjectType.categoryType(forIdentifier: .sleepAnalysis)!
-            let status = healthStore.authorizationStatus(for: sleepType)
-            healthKitAuthorized = status == .sharingAuthorized
-        }
-        
         // Check Calendar authorization
         let status = EKEventStore.authorizationStatus(for: .event)
         calendarAuthorized = status == .authorized
-    }
-    
-    func requestHealthKitAccess() {
-        guard HKHealthStore.isHealthDataAvailable() else {
-            return
-        }
-        
-        let typesToRead: Set<HKObjectType> = [
-            HKObjectType.categoryType(forIdentifier: .sleepAnalysis)!,
-            HKObjectType.quantityType(forIdentifier: .heartRateVariabilitySDNN)!,
-            HKObjectType.quantityType(forIdentifier: .heartRate)!
-        ]
-        
-        healthStore.requestAuthorization(toShare: nil, read: typesToRead) { [weak self] success, error in
-            DispatchQueue.main.async {
-                self?.healthKitAuthorized = success
-                if let error = error {
-                    print("HealthKit authorization error: \(error.localizedDescription)")
-                }
-            }
-        }
     }
     
     func requestCalendarAccess() {

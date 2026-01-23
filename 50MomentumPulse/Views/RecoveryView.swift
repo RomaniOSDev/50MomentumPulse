@@ -34,7 +34,7 @@ struct RecoveryView: View {
                     }) {
                         HStack {
                             Image(systemName: "pencil.circle.fill")
-                            Text("Update Fatigue & Stress")
+                            Text("Update Metrics")
                         }
                         .font(.headline)
                         .foregroundColor(.white)
@@ -272,12 +272,32 @@ struct FatigueStressInputSheet: View {
     @ObservedObject var viewModel: RecoveryViewModel
     @Environment(\.dismiss) var dismiss
     
+    @State private var sleepValue: Double = 0.7
+    @State private var hrvValue: Double = 0.6
     @State private var fatigueValue: Double = 0.4
     @State private var stressValue: Double = 0.3
     
     var body: some View {
         NavigationView {
             Form {
+                Section(header: Text("Sleep Quality")) {
+                    VStack(alignment: .leading, spacing: 8) {
+                        Text("Sleep: \(Int(sleepValue * 100))%")
+                            .font(.headline)
+                        Slider(value: $sleepValue, in: 0...1, step: 0.01)
+                    }
+                    .padding(.vertical, 8)
+                }
+                
+                Section(header: Text("HRV (Heart Rate Variability)")) {
+                    VStack(alignment: .leading, spacing: 8) {
+                        Text("HRV: \(Int(hrvValue * 100))%")
+                            .font(.headline)
+                        Slider(value: $hrvValue, in: 0...1, step: 0.01)
+                    }
+                    .padding(.vertical, 8)
+                }
+                
                 Section(header: Text("Fatigue Level")) {
                     VStack(alignment: .leading, spacing: 8) {
                         Text("Fatigue: \(Int(fatigueValue * 100))%")
@@ -298,6 +318,21 @@ struct FatigueStressInputSheet: View {
             }
             .navigationTitle("Update Metrics")
             .navigationBarTitleDisplayMode(.inline)
+            .onAppear {
+                // Load current values
+                if let sleepIndex = viewModel.metrics.firstIndex(where: { $0.name == "Sleep" }) {
+                    sleepValue = viewModel.metrics[sleepIndex].value
+                }
+                if let hrvIndex = viewModel.metrics.firstIndex(where: { $0.name == "HRV" }) {
+                    hrvValue = viewModel.metrics[hrvIndex].value
+                }
+                if let fatigueIndex = viewModel.metrics.firstIndex(where: { $0.name == "Fatigue" }) {
+                    fatigueValue = viewModel.metrics[fatigueIndex].value
+                }
+                if let stressIndex = viewModel.metrics.firstIndex(where: { $0.name == "Stress" }) {
+                    stressValue = viewModel.metrics[stressIndex].value
+                }
+            }
             .toolbar {
                 ToolbarItem(placement: .navigationBarLeading) {
                     Button("Cancel") {
@@ -306,9 +341,10 @@ struct FatigueStressInputSheet: View {
                 }
                 ToolbarItem(placement: .navigationBarTrailing) {
                     Button("Save") {
+                        viewModel.updateSleep(sleepValue)
+                        viewModel.updateHRV(hrvValue)
                         viewModel.updateFatigue(fatigueValue)
                         viewModel.updateStress(stressValue)
-                        viewModel.updateReadiness()
                         dismiss()
                     }
                     .fontWeight(.semibold)

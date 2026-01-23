@@ -7,7 +7,6 @@
 
 import Foundation
 import Combine
-import HealthKit
 
 struct RecoveryMetric {
     let name: String
@@ -19,12 +18,11 @@ class RecoveryViewModel: ObservableObject {
     @Published var metrics: [RecoveryMetric] = []
     @Published var isLoading: Bool = false
     
-    private let healthStore = HKHealthStore()
     private var cancellables = Set<AnyCancellable>()
     
     init() {
         setupMetrics()
-        requestHealthKitAccess()
+        loadSavedMetrics()
     }
     
     private func setupMetrics() {
@@ -37,107 +35,59 @@ class RecoveryViewModel: ObservableObject {
         ]
     }
     
-    func requestHealthKitAccess() {
-        guard HKHealthStore.isHealthDataAvailable() else {
-            return
+    private func loadSavedMetrics() {
+        // Load saved metrics from UserDefaults if available
+        if let sleepValue = UserDefaults.standard.object(forKey: "recovery_sleep") as? Double,
+           let index = metrics.firstIndex(where: { $0.name == "Sleep" }) {
+            metrics[index].value = sleepValue
         }
         
-        let typesToRead: Set<HKObjectType> = [
-            HKObjectType.categoryType(forIdentifier: .sleepAnalysis)!,
-            HKObjectType.quantityType(forIdentifier: .heartRateVariabilitySDNN)!
-        ]
+        if let hrvValue = UserDefaults.standard.object(forKey: "recovery_hrv") as? Double,
+           let index = metrics.firstIndex(where: { $0.name == "HRV" }) {
+            metrics[index].value = hrvValue
+        }
         
-        healthStore.requestAuthorization(toShare: nil, read: typesToRead) { [weak self] success, error in
-            if success {
-                DispatchQueue.main.async {
-                    self?.loadHealthData()
-                }
-            }
+        updateReadiness()
+    }
+    
+    func saveMetrics() {
+        // Save metrics to UserDefaults
+        if let sleepIndex = metrics.firstIndex(where: { $0.name == "Sleep" }) {
+            UserDefaults.standard.set(metrics[sleepIndex].value, forKey: "recovery_sleep")
+        }
+        
+        if let hrvIndex = metrics.firstIndex(where: { $0.name == "HRV" }) {
+            UserDefaults.standard.set(metrics[hrvIndex].value, forKey: "recovery_hrv")
         }
     }
     
-    private func loadHealthData() {
-        isLoading = true
-        
-        // Load sleep data
-        loadSleepData()
-        
-        // Load HRV data
-        loadHRVData()
-        
-        // Simulate loading delay
-        DispatchQueue.main.asyncAfter(deadline: .now() + 1.0) { [weak self] in
-            self?.isLoading = false
+    func updateSleep(_ value: Double) {
+        if let index = metrics.firstIndex(where: { $0.name == "Sleep" }) {
+            metrics[index].value = value
+            saveMetrics()
+            updateReadiness()
         }
     }
     
-    private func loadSleepData() {
-        let sleepType = HKObjectType.categoryType(forIdentifier: .sleepAnalysis)!
-        let sortDescriptor = NSSortDescriptor(key: HKSampleSortIdentifierEndDate, ascending: false)
-        let query = HKSampleQuery(
-            sampleType: sleepType,
-            predicate: nil,
-            limit: 1,
-            sortDescriptors: [sortDescriptor]
-        ) { [weak self] query, samples, error in
-            guard let samples = samples as? [HKCategorySample],
-                  let lastSample = samples.first else {
-                return
-            }
-            
-            let duration = lastSample.endDate.timeIntervalSince(lastSample.startDate)
-            let hours = duration / 3600.0
-            let normalizedValue = min(hours / 8.0, 1.0)
-            
-            DispatchQueue.main.async {
-                if let index = self?.metrics.firstIndex(where: { $0.name == "Sleep" }) {
-                    self?.metrics[index].value = normalizedValue
-                }
-            }
+    func updateHRV(_ value: Double) {
+        if let index = metrics.firstIndex(where: { $0.name == "HRV" }) {
+            metrics[index].value = value
+            saveMetrics()
+            updateReadiness()
         }
-        
-        healthStore.execute(query)
-    }
-    
-    private func loadHRVData() {
-        guard let hrvType = HKQuantityType.quantityType(forIdentifier: .heartRateVariabilitySDNN) else {
-            return
-        }
-        
-        let sortDescriptor = NSSortDescriptor(key: HKSampleSortIdentifierEndDate, ascending: false)
-        let query = HKSampleQuery(
-            sampleType: hrvType,
-            predicate: nil,
-            limit: 1,
-            sortDescriptors: [sortDescriptor]
-        ) { [weak self] query, samples, error in
-            guard let samples = samples as? [HKQuantitySample],
-                  let lastSample = samples.first else {
-                return
-            }
-            
-            let hrvValue = lastSample.quantity.doubleValue(for: HKUnit.secondUnit(with: .milli))
-            let normalizedValue = min(hrvValue / 60.0, 1.0)
-            
-            DispatchQueue.main.async {
-                if let index = self?.metrics.firstIndex(where: { $0.name == "HRV" }) {
-                    self?.metrics[index].value = normalizedValue
-                }
-            }
-        }
-        
-        healthStore.execute(query)
     }
     
     func updateFatigue(_ value: Double) {
         if let index = metrics.firstIndex(where: { $0.name == "Fatigue" }) {
             metrics[index].value = value
+            updateReadiness()
         }
     }
     
     func updateStress(_ value: Double) {
         if let index = metrics.firstIndex(where: { $0.name == "Stress" }) {
             metrics[index].value = value
+            updateReadiness()
         }
     }
     

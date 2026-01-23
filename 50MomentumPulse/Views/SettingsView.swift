@@ -129,13 +129,6 @@ struct SettingsView: View {
                         Text("1.0.0")
                             .foregroundColor(.gray)
                     }
-                    
-                    HStack {
-                        Text("Build")
-                        Spacer()
-                        Text("1")
-                            .foregroundColor(.gray)
-                    }
                 }
             }
             .navigationTitle("Settings")
